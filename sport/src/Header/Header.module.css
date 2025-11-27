@@ -1,0 +1,53 @@
+@import url("https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  width: 100vw;
+  height: 16vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1000;
+}
+header nav {
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header nav img {
+  width: 6vw;
+  height: 12vw;
+}
+header nav .linkcont {
+  width: 39vw;
+  display: flex;
+  justify-content: space-between;
+}
+header nav .linkcont a {
+  text-decoration: none;
+  color: white;
+}
+header nav .imgnav {
+  width: 12vw;
+  display: flex;
+  align-items: center;
+}
+header nav .imgnav img:nth-child(1) {
+  width: 5vw;
+  height: 6vh;
+}
+header nav .imgnav img:nth-child(2) {
+  width: 5vw;
+  height: 6vh;
+}
+header nav .imgnav img:nth-child(3) {
+  width: 5vw;
+  height: 6vh;
+}
+
+/*# sourceMappingURL=Header.module.css.map */
